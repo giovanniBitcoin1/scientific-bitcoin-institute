@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-12T05:56:39Z",
+  "series": {
+    "btc-daily": {
+      "file": "btc-daily.json",
+      "ok": true,
+      "checked_at": "2026-12-12T05:56:39Z",
+      "updated_at": "2026-12-12T05:56:39Z",
+      "rows": {
+        "rows": 5595
+      }
+    },
+    "btc-hourly": {
+      "file": "btc-hourly.json",
+      "ok": true,
+      "checked_at": "2026-12-12T05:56:39Z",
+      "updated_at": "2026-12-12T05:56:39Z",
+      "rows": {
+        "rows": 1440
+      }
+    },
+    "fear-greed": {
+      "file": "fear-greed.json",
+      "ok": true,
+      "checked_at": "2026-12-12T05:56:39Z",
+      "updated_at": "2026-12-12T05:56:39Z",
+      "rows": {
+        "rows": 3233
+      }
+    },
+    "mining": {
+      "file": "mining.json",
+      "ok": true,
+      "checked_at": "2026-12-12T05:56:39Z",
+      "updated_at": "2026-12-12T05:56:39Z",
+      "rows": {
+        "adjustments": 471,
+        "hashrate": 6552
+      }
+    },
+    "network-activity": {
+      "file": "network-activity.json",
+      "ok": true,
+      "checked_at": "2026-12-12T05:56:39Z",
+      "updated_at": "2026-12-12T05:56:39Z",
+      "rows": {
+        "daily": 6532,
+        "snapshots": 51
+      }
+    },
+    "news-volume": {
+      "file": "news-volume.json",
+      "ok": false,
+      "checked_at": "2026-12-12T05:56:39Z",
+      "error": "HTTP 429 from api.gdeltproject.org: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us",
+      "updated_at": "2026-12-11T12:05:57Z",
+      "rows": {
+        "rows": 353
+      }
+    },
+    "wiki-pageviews": {
+      "file": "wiki-pageviews.json",
+      "ok": true,
+      "checked_at": "2026-12-12T05:56:39Z",
+      "updated_at": "2026-12-12T05:56:39Z",
+      "rows": {
+        "rows": 4182
+      }
+    }
+  }
+}
